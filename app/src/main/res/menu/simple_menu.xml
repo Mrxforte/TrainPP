@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/randomImage"
+        android:title="Random Image" />
+    <item
+        android:id="@+id/quizScreen"
+        android:title="Quiz Screen" />
+    <item
+        android:id="@+id/declarativeUI"
+        android:title="Declarative Ui" />
+    <item
+        android:id="@+id/animations"
+        android:title="Animations" />
+</menu>
